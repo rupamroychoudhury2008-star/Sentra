@@ -1,0 +1,206 @@
+# ==========================================
+# Python
+# ==========================================
+
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+*.egg
+
+# Virtual Environments
+venv/
+.venv/
+ENV/
+env/
+virtualenv/
+.python-version
+
+# Pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Installer logs
+pip-wheel-metadata/
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+
+# Type checking
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Ruff
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# SQLite
+*.sqlite3
+*.db
+
+# Logs
+*.log
+
+# ==========================================
+# Node / React
+# ==========================================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# Build
+build/
+dist/
+
+# Cache
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.svelte-kit/
+.vite/
+vite.svg
+
+# Coverage
+coverage/
+
+# ESLint
+.eslintcache
+
+# ==========================================
+# React
+# ==========================================
+
+/frontend/node_modules/
+/frontend/build/
+/frontend/dist/
+
+# ==========================================
+# VS Code
+# ==========================================
+
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# ==========================================
+# JetBrains
+# ==========================================
+
+.idea/
+*.iml
+
+# ==========================================
+# OS Files
+# ==========================================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Temporary Files
+# ==========================================
+
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# ==========================================
+# Archives
+# ==========================================
+
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+
+# ==========================================
+# Runtime Data
+# ==========================================
+
+*.pid
+*.seed
+*.pid.lock
+
+# ==========================================
+# Media (Optional)
+# Uncomment if generated dynamically
+# ==========================================
+
+# uploads/
+# outputs/
+# results/
+# inference/
+# generated/
+
+# ==========================================
+# Machine Learning
+# Uncomment if models are too large
+# ==========================================
+
+# *.pt
+# *.pth
+# *.onnx
+# *.ckpt
+# *.h5
+# *.tflite
+# models/
+.venv/
+venv/
+node_modules/
+models/
+*.pkl
+*.pt
+*.pth
+dist/
+build/
+.env
+__pycache__/
